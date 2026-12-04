@@ -25,11 +25,11 @@ body:
         4. Write down the name exactly, with the same capital letters and spaces. Write down the MAC address too. It looks like `AA:BB:CC:DD:EE:FF`. You need it to add the fan by hand. You do not need to send it to us, and you may hide it in your screenshots.
         5. Click your fan's line and take a screenshot of the details.
 
-        You can also use the nRF Connect app <a href="https://apps.apple.com/app/nrf-connect-for-mobile/id1054362403"><img src="https://raw.githubusercontent.com/eriknn/ha-pax_ble/main/docs/images/icon-apple.svg" height="14" alt="App Store"></a> <a href="https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp"><img src="https://raw.githubusercontent.com/eriknn/ha-pax_ble/main/docs/images/icon-android.svg" height="14" alt="Google Play"></a>. iPhones do not show the MAC address, so use the Home Assistant page for that.
+        You can also use the nRF Connect app <a href="https://apps.apple.com/app/nrf-connect-for-mobile/id1054362403"><img src="https://raw.githubusercontent.com/aioue/ha-pax_ble/docs/new-device-form/docs/images/icon-apple.svg" height="14" alt="App Store"></a> <a href="https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp"><img src="https://raw.githubusercontent.com/aioue/ha-pax_ble/docs/new-device-form/docs/images/icon-android.svg" height="14" alt="Google Play"></a>. iPhones do not show the MAC address, so use the Home Assistant page for that.
 
         In nRF Connect, each device shows its name, with its MAC address below it. The dBm number is the signal: the number closest to 0 is the strongest. This example shows two Vent-Axia Svara fans. The one at -64 dBm is closer to the phone. Devices without a name show N/A.
 
-        <img src="https://raw.githubusercontent.com/eriknn/ha-pax_ble/main/docs/images/nrf-connect-scanner.png" width="270" alt="nRF Connect scanner showing two Vent-Axia Svara fans, MAC addresses blurred">
+        <img src="https://raw.githubusercontent.com/aioue/ha-pax_ble/docs/new-device-form/docs/images/nrf-connect-scanner.png" width="270" alt="nRF Connect scanner showing two Vent-Axia Svara fans, MAC addresses blurred">
 
         ## 2. Test your fan
 
